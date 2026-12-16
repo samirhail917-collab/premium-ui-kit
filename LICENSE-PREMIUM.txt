@@ -1,0 +1,53 @@
+PREMIUM UI KIT — PAID LICENCE
+==============================
+
+Copyright (c) Samir Hail. All rights reserved.
+
+This product is sold under a proprietary paid licence. It is NOT open
+source and is NOT covered by the MIT licence. The GitHub repository is a
+free preview only; the full paid files are delivered after purchase via
+Gumroad (link coming soon).
+
+TIERS
+-----
+Starter ($19): 20 app screens, 15 website sections and 60 components for
+your own projects.
+
+Creator ($29): the full kit (40+ app screens, 30+ website sections, 120+
+components) for your own and client projects, with free updates.
+
+Agency ($49): everything in Creator for agency-wide use, priority support
+and updates forever.
+
+YOU MAY
+-------
+- Use the screens, sections and components in finished websites and apps
+  within your tier.
+- Customise colours, type, spacing and content freely.
+- Keep finished projects live after the licence ends, provided the kit
+  itself is not redistributed.
+
+YOU MAY NOT
+-----------
+- Resell, share, upload or redistribute the kit or its source files.
+- Sell or give away a competing UI kit built from these files.
+- Claim the kit as your own product or remove licence notices.
+
+OWNERSHIP
+---------
+Samir Hail retains ownership of the kit. You receive a licence to use it,
+not ownership of the source files.
+
+14-DAY GUARANTEE
+----------------
+Every tier includes a 14-day money-back guarantee. If you receive a refund,
+your licence ends and you must stop using the files.
+
+WARRANTY
+--------
+The kit is provided "as is" without warranty of any kind. Liability is
+limited to the amount you paid.
+
+QUESTIONS
+---------
+Contact Samir Hail through GitHub: https://github.com/samirhail917-collab
